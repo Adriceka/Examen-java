@@ -10,7 +10,7 @@ import edu.teamrocket.examen.service.impl.EmployeeManagementServiceImpl;
 import java.util.List;
 import java.util.Map;
 
-public class App {
+public class Examen {
     public static void main(String[] args) {
 
         System.out.println("=== Springfield Power Plant Employee Management System ===\n");
